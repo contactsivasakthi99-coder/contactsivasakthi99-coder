@@ -127,11 +127,11 @@ The model identifies approximately 79.68% of actual churn customers in the test 
 ## 📚 Currently Learning
 
 - Advanced Python for Data Science
-- SQL for Data Analysis
-- Machine Learning
-- Data Visualization
-- Real-world Data Science Projects
-- Model Optimization
+- Advanced SQL and Complex Queries
+- Machine Learning Model Optimization
+- Data Visualization and Dashboard Development
+- Building Real-World Data Science Projects
+- Data Science Interview Preparation
 
 ---
 
